@@ -1,0 +1,14 @@
+# CareerCoach Knowledge Base
+
+## Section 1: The STAR Method for Behavioral Interviews
+The STAR method is a structured manner of responding to a behavioral-based interview question by discussing the specific **Situation**, **Task**, **Action**, and **Result** of the situation you are describing.
+
+- **Situation:** Describe the context. Where were you? What was the project? Who was involved? Provide the background.
+- **Task:** What was your specific responsibility? What was the goal or challenge you were tasked with?
+- **Action:** What specific actions did YOU take to address the task or challenge? Use "I" statements, not "we."
+- **Result:** What was the outcome of your actions? Quantify it if possible. For example: "As a result, we increased user engagement by 15%," or "The project was completed two days ahead of schedule."
+
+## Section 2: Key Resume Tips for 2025
+- **ATS Optimization:** Use standard fonts and a clean layout. Include keywords from the job description in your skills and experience sections. Avoid tables, columns, and images that can confuse Applicant Tracking Systems (ATS).
+- **Impact-Oriented Bullet Points:** Start each bullet point with a strong action verb (e.g., "Managed," "Developed," "Streamlined"). Focus on accomplishments, not just duties. For example, instead of "Responsible for social media," write "Grew the company's Instagram following by 500% in 3 months by creating a new content strategy."
+- **Professional Summary:** Replace the outdated "Objective" section with a 2-3 sentence Professional Summary at the top. This should highlight your years of experience, key skills, and biggest career achievements.
